@@ -262,3 +262,10 @@ body{font-size:15px;line-height:1.72}
 .founder-photo-wrap{width:min(100%,360px);margin:0 auto}
 .founder-story-copy{width:min(100%,900px);margin:0 auto}
 .founder-story-copy h2{margin-top:0}
+
+/* Consistent inline SVG icon system */
+.ui-icon{display:block;width:1.35em;height:1.35em;flex:0 0 auto}
+.service-symbol .ui-icon,.card-icon .ui-icon{width:25px;height:25px}
+.menu-toggle{display:none;align-items:center;justify-content:center}
+.menu-toggle .ui-icon{width:22px;height:22px}
+@media(max-width:1020px){.menu-toggle{display:flex}}
