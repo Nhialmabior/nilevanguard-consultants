@@ -255,3 +255,10 @@ body{font-size:15px;line-height:1.72}
 @media(max-width:1020px){.reason-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.founder-feature-grid{grid-template-columns:.8fr 1.2fr}}
 @media(max-width:760px){.founder-feature-grid{grid-template-columns:1fr}.founder-feature-photo{max-width:430px}.sector-callout{align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.reason-grid,.project-preview-grid{grid-template-columns:1fr}.reason-card{min-height:0}.project-preview-card>img{height:210px}.founder-feature-photo img{max-height:390px}.home-service-card{min-height:205px}}
+
+
+/* Founder profile follows the requested portrait-first, story-below layout */
+.founder-story{grid-template-columns:minmax(0,1fr);gap:34px}
+.founder-photo-wrap{width:min(100%,360px);margin:0 auto}
+.founder-story-copy{width:min(100%,900px);margin:0 auto}
+.founder-story-copy h2{margin-top:0}
