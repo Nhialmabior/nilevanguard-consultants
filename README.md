@@ -1,6 +1,6 @@
 # NileVanguard Consultants Website
 
-A responsive, multi-page static website starter for NileVanguard Consultants.
+A responsive, multi-page website for NileVanguard, a founder-led digital venture by Nhial Mabior Garang.
 
 ## Design rules
 - Flat colours only: no CSS gradients or gradient fills.
@@ -9,7 +9,7 @@ A responsive, multi-page static website starter for NileVanguard Consultants.
 - SVG logo and favicon included.
 
 ## Pages
-Home, About, Services, Projects, Industries, Insights and Contact.
+Home, About (including the founder story), Services, Projects, Industries, Insights and Contact.
 
 ## Run locally
 From this folder, run:
@@ -21,8 +21,8 @@ python -m http.server 5500
 Open http://localhost:5500
 
 ## Contact configuration
-Edit `js/config.js` and add the verified company email and WhatsApp number.
-The current enquiry form prepares an email using the visitor's email application. It is not a hosted form backend.
+Edit `js/config.js` and add the founder-approved public email and WhatsApp number. Do not publish personal contact details without explicit confirmation.
+The current enquiry form prepares an email using the visitor's email application. It is not a hosted form backend. Contact recipient details remain blank until confirmed.
 Do not publish placeholder or invented contact details.
 
 ## Images
