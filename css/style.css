@@ -338,3 +338,41 @@ body{font-size:15px;line-height:1.72}
 .future-case-next .actions{margin-top:18px}
 @media(max-width:900px){.future-case-hero,.future-case-content{grid-template-columns:1fr}.future-case-hero>img{max-height:390px}.future-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.future-case-facts{grid-template-columns:1fr 1fr}.future-case-features{grid-template-columns:1fr}.future-case-next{align-items:flex-start;flex-direction:column}.future-case-hero>img{min-height:220px}}
+
+
+/* EduLongView education technology case study */
+.edu-case-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,62px);align-items:center}
+.edu-case-hero>img{width:100%;height:100%;max-height:510px;min-height:330px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
+.edu-case-summary h2,.edu-case-content h2,.edu-case-next h2,.edu-case-roadmap h2{color:var(--navy);font-size:clamp(27px,3vw,38px);line-height:1.2;letter-spacing:-.8px;margin:10px 0 14px}
+.edu-case-summary>p,.edu-case-content p,.edu-case-next p,.edu-case-roadmap>div>p{color:var(--muted);line-height:1.9;margin:0 0 13px}
+.edu-case-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin:23px 0}
+.edu-case-facts>div{border-top:1px solid var(--line);padding-top:10px}
+.edu-case-facts dt{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.edu-case-facts dd{color:var(--navy);font-size:13px;font-weight:700;margin-top:3px}
+.edu-case-content{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,82px)}
+.edu-case-content>div{max-width:620px}
+.edu-case-heading{max-width:780px;margin:0 0 32px}
+.edu-case-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.edu-case-feature{padding:23px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow-soft)}
+.edu-case-feature>span{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
+.edu-case-feature h3,.edu-case-stack h3,.edu-case-principle-card h3{color:var(--navy);font-size:16px;line-height:1.4;margin:17px 0 8px}
+.edu-case-feature p{color:var(--muted);font-size:13px;line-height:1.8}
+.edu-case-principles,.edu-case-tech{align-items:start}
+.edu-case-principle-card,.edu-case-stack{padding:26px;background:#fff;border:1px solid var(--line);border-radius:7px}
+.edu-case-principle-card h3,.edu-case-stack h3{margin-top:0}
+.edu-case-principle-card .check-list,.edu-case-stack .check-list{margin:12px 0 0}
+.edu-case-stack .notice{margin:20px 0 0}
+.edu-case-roadmap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,80px);align-items:start}
+.edu-case-status-list{display:grid;gap:0}
+.edu-case-status-list>div{display:grid;grid-template-columns:12px 1fr auto;gap:14px;align-items:start;padding:17px 0;border-bottom:1px solid var(--line)}
+.status-dot{width:9px;height:9px;margin-top:7px;border-radius:50%;background:#AAB4C0}
+.status-done{background:#2E8069}
+.status-progress{background:var(--gold)}
+.status-planned{background:#AAB4C0}
+.edu-case-status-list strong{display:block;color:var(--navy);font-size:14px}
+.edu-case-status-list p{color:var(--muted);font-size:12px;line-height:1.7;margin-top:4px}
+.edu-case-status-list em{color:var(--muted);font-size:10px;font-style:normal;font-weight:700;text-align:right;white-space:nowrap}
+.edu-case-next{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.edu-case-next .actions{margin-top:18px}
+@media(max-width:900px){.edu-case-hero,.edu-case-content,.edu-case-roadmap{grid-template-columns:1fr}.edu-case-hero>img{max-height:390px}.edu-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.edu-case-facts{grid-template-columns:1fr 1fr}.edu-case-features{grid-template-columns:1fr}.edu-case-next{align-items:flex-start;flex-direction:column}.edu-case-hero>img{min-height:220px}.edu-case-status-list>div{grid-template-columns:12px 1fr}.edu-case-status-list em{grid-column:2;text-align:left}}
