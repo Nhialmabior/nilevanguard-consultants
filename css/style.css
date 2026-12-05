@@ -259,7 +259,7 @@ body{font-size:15px;line-height:1.72}
 
 /* Portfolio media sourced from the corresponding project repositories */
 .project-card img.brand-preview{object-fit:contain;padding:30px}
-.project-card img.east-afro-preview{background:#0B1638;padding:24px}
+.project-card img.east-afro-preview{object-fit:cover;background:#F3F4F6;padding:0}
 .project-card img.edulongview-preview{background:#0F766E;padding:54px}
 .project-card img.priorproof-preview{background:#F3F6FA;padding:45px}
 .project-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 15px;font-size:12px;line-height:1.5}
@@ -278,7 +278,7 @@ body{font-size:15px;line-height:1.72}
 @media(max-width:760px){.portfolio-cards{grid-template-columns:1fr;max-width:560px}}
 
 /* Homepage project previews use the matching project assets */
-.project-preview-card>img.east-afro-home-preview{object-fit:contain;padding:22px;background:#0B1638}
+.project-preview-card>img.east-afro-home-preview{object-fit:cover;padding:0;background:#F3F4F6}
 .project-preview-card>img.future-forwards-home-preview{object-fit:cover;background:#fff}
 .project-preview-card>img.edulongview-home-preview{object-fit:cover;background:#F3F7F6}
 .project-preview-card>img.priorproof-home-preview{object-fit:contain;padding:34px;background:#F3F6FA}
