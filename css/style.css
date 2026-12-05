@@ -376,3 +376,44 @@ body{font-size:15px;line-height:1.72}
 .edu-case-next .actions{margin-top:18px}
 @media(max-width:900px){.edu-case-hero,.edu-case-content,.edu-case-roadmap{grid-template-columns:1fr}.edu-case-hero>img{max-height:390px}.edu-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.edu-case-facts{grid-template-columns:1fr 1fr}.edu-case-features{grid-template-columns:1fr}.edu-case-next{align-items:flex-start;flex-direction:column}.edu-case-hero>img{min-height:220px}.edu-case-status-list>div{grid-template-columns:12px 1fr}.edu-case-status-list em{grid-column:2;text-align:left}}
+
+
+/* PriorProof skills documentation case study */
+.prior-case-hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,65px);align-items:center}
+.prior-brand-panel{min-height:380px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(30px,5vw,58px);background:#142B50;color:#fff;border-radius:8px;position:relative;overflow:hidden}
+.prior-brand-panel::after{content:"";position:absolute;right:-75px;bottom:-100px;width:250px;height:250px;border:1px solid rgba(214,182,93,.45);border-radius:50%;pointer-events:none}
+.prior-brand-panel img{width:min(270px,85%);max-height:105px;object-fit:contain;object-position:left center;padding:14px;background:#fff;border-radius:6px}
+.prior-brand-panel>span{color:#D6B65D;font-size:10px;font-weight:800;letter-spacing:1.5px;margin-top:30px}
+.prior-brand-panel>p{max-width:340px;color:#E1E8F1;font-size:clamp(20px,2.5vw,27px);line-height:1.4;font-weight:700;margin-top:12px}
+.prior-case-summary h2,.prior-case-content h2,.prior-case-next h2,.prior-case-roadmap h2{color:var(--navy);font-size:clamp(27px,3vw,38px);line-height:1.2;letter-spacing:-.8px;margin:10px 0 14px}
+.prior-case-summary>p,.prior-case-content p,.prior-case-next p,.prior-case-roadmap>div>p{color:var(--muted);line-height:1.9;margin:0 0 13px}
+.prior-case-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin:23px 0}
+.prior-case-facts>div{border-top:1px solid var(--line);padding-top:10px}
+.prior-case-facts dt{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.prior-case-facts dd{color:var(--navy);font-size:13px;font-weight:700;margin-top:3px}
+.prior-case-content{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,82px);align-items:start}
+.prior-case-content>div{max-width:640px}
+.prior-case-heading{max-width:800px;margin:0 0 32px}
+.prior-case-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.prior-case-feature{padding:23px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow-soft)}
+.prior-case-feature>span{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
+.prior-case-feature h3,.prior-case-stack h3,.prior-case-trust-card h3{color:var(--navy);font-size:16px;line-height:1.4;margin:17px 0 8px}
+.prior-case-feature p{color:var(--muted);font-size:13px;line-height:1.8}
+.prior-case-trust-card,.prior-case-stack{padding:26px;background:#fff;border:1px solid var(--line);border-radius:7px}
+.prior-case-trust-card h3,.prior-case-stack h3{margin-top:0}
+.prior-case-trust-card .check-list,.prior-case-stack .check-list{margin:12px 0 0}
+.prior-case-stack .notice{margin:20px 0 0}
+.prior-case-roadmap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,80px);align-items:start}
+.prior-case-status-list{display:grid;gap:0}
+.prior-case-status-list>div{display:grid;grid-template-columns:12px 1fr auto;gap:14px;align-items:start;padding:17px 0;border-bottom:1px solid var(--line)}
+.prior-status-dot{width:9px;height:9px;margin-top:7px;border-radius:50%;background:#AAB4C0}
+.prior-status-done{background:#2E8069}
+.prior-status-progress{background:var(--gold)}
+.prior-status-planned{background:#AAB4C0}
+.prior-case-status-list strong{display:block;color:var(--navy);font-size:14px}
+.prior-case-status-list p{color:var(--muted);font-size:12px;line-height:1.7;margin-top:4px}
+.prior-case-status-list em{color:var(--muted);font-size:10px;font-style:normal;font-weight:700;text-align:right;white-space:nowrap}
+.prior-case-next{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.prior-case-next .actions{margin-top:18px}
+@media(max-width:900px){.prior-case-hero,.prior-case-content,.prior-case-roadmap{grid-template-columns:1fr}.prior-brand-panel{min-height:300px}.prior-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.prior-case-facts{grid-template-columns:1fr 1fr}.prior-case-features{grid-template-columns:1fr}.prior-case-next{align-items:flex-start;flex-direction:column}.prior-brand-panel{min-height:250px}.prior-case-status-list>div{grid-template-columns:12px 1fr}.prior-case-status-list em{grid-column:2;text-align:left}}
