@@ -4,7 +4,7 @@ A responsive, multi-page website for NileVanguard Consultants, an IT consultancy
 
 ## Design rules
 - Flat colours only: no CSS gradients or gradient fills.
-- Brand palette: navy `#102747`, blue `#1769AA`, gold `#D6B65D`, white and light grey.
+- Brand palette: navy `#102747`, blue `#234F78`, gold `#D6B65D`, white and light grey.
 - Responsive navigation and layouts.
 - SVG logo and favicon included.
 
@@ -27,7 +27,11 @@ Open http://localhost:5500
 - Email opens the visitor's configured email application. WhatsApp opens a chat with the business number.
 
 ## Images
-The website currently references Unsplash images by URL. Check current Unsplash licence terms and image availability before production launch. For reliability, download approved images and store them in `assets/images/`, then update the image paths.
+The site currently uses remote Unsplash images, including illustrative portfolio imagery. Before launch, replace the portfolio placeholders with approved screenshots of the actual projects, and use locally stored, optimised images where practical.
 
 ## Deployment
-This is a static website and can be deployed with GitHub Pages. No build command or server-side service is required.
+The production site is intended for GitHub Pages at `https://nhialmabior.github.io/nilevanguard-consultants/`. This is a static website; no build command or server-side service is required. Confirm the GitHub Pages publishing source and test the published pages after merging.
+
+
+## Search visibility
+Each page includes canonical and social-sharing metadata. `sitemap.xml` lists the public pages and `robots.txt` points crawlers to the sitemap.
