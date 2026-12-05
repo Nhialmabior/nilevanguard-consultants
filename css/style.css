@@ -282,3 +282,31 @@ body{font-size:15px;line-height:1.72}
 .project-preview-card>img.future-forwards-home-preview{object-fit:cover;background:#fff}
 .project-preview-card>img.edulongview-home-preview{object-fit:cover;background:#F3F7F6}
 .project-preview-card>img.priorproof-home-preview{object-fit:contain;padding:34px;background:#F3F6FA}
+
+
+/* East Afro Hotel case study */
+.east-case-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,62px);align-items:center}
+.east-case-hero>img{width:100%;height:100%;max-height:510px;min-height:330px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
+.east-case-summary h2,.east-case-content h2,.east-case-next h2{color:var(--navy);font-size:clamp(27px,3vw,38px);line-height:1.2;letter-spacing:-.8px;margin:10px 0 14px}
+.east-case-summary>p,.east-case-content p,.east-case-next p{color:var(--muted);line-height:1.9;margin:0 0 13px}
+.east-case-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin:23px 0}
+.east-case-facts>div{border-top:1px solid var(--line);padding-top:10px}
+.east-case-facts dt{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.east-case-facts dd{color:var(--navy);font-size:13px;font-weight:700;margin-top:3px}
+.east-case-content{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,82px)}
+.east-case-content>div{max-width:590px}
+.east-case-heading{max-width:760px;margin:0 0 32px}
+.east-case-features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.east-case-feature{padding:23px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow-soft)}
+.east-case-feature>span{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
+.east-case-feature h3,.east-case-stack h3{color:var(--navy);font-size:16px;line-height:1.4;margin:17px 0 8px}
+.east-case-feature p{color:var(--muted);font-size:13px;line-height:1.8}
+.east-case-tech{align-items:start}
+.east-case-stack{padding:26px;background:#fff;border:1px solid var(--line);border-radius:7px}
+.east-case-stack h3{margin-top:0}
+.east-case-stack .check-list{margin:12px 0 20px}
+.east-case-stack .notice{margin-bottom:0}
+.east-case-next{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.east-case-next .actions{margin-top:18px}
+@media(max-width:900px){.east-case-hero,.east-case-content{grid-template-columns:1fr}.east-case-hero>img{max-height:390px}.east-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.east-case-facts{grid-template-columns:1fr 1fr}.east-case-features{grid-template-columns:1fr}.east-case-next{align-items:flex-start;flex-direction:column}.east-case-hero>img{min-height:220px}}
