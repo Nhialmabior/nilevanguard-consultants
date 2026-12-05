@@ -20,10 +20,14 @@ python -m http.server 5500
 
 Open http://localhost:5500
 
-## Contact configuration
-Edit `js/config.js` and add the founder-approved public email and WhatsApp number. Do not publish personal contact details without explicit confirmation.
-The current enquiry form prepares an email using the visitor's email application. It is not a hosted form backend. Contact recipient details remain blank until confirmed.
-Do not publish placeholder or invented contact details.
+## Contact and enquiry form
+- Public email: nhialmabior350@gmail.com
+- Phone / WhatsApp: +254 759 949 074
+- The contact page uses a Netlify Forms HTML form; no custom API or database is required.
+- Deploy the repository to Netlify with the repository root as the publish directory and leave the build command empty.
+- After deployment, confirm the `nilevanguard-enquiry` form appears in Netlify Forms.
+- Configure email notifications in the Netlify dashboard so new submissions are sent to the business email.
+- Trigger a new deployment after any future changes to the form markup so Netlify can detect the form.
 
 ## Images
 The website currently references Unsplash images by URL. Check current Unsplash licence terms and image availability before production launch. For reliability, download approved images and store them in `assets/images/`, then update the image paths.
