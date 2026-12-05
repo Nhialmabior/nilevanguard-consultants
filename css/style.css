@@ -1,5 +1,5 @@
 :root{
-  --navy:#102747;--blue:#1769AA;--gold:#D6B65D;--white:#FFFFFF;--light:#F3F5F7;
+  --navy:#102747;--blue:#234F78;--gold:#D6B65D;--white:#FFFFFF;--light:#F3F5F7;
   --ink:#26364A;--muted:#667085;--line:#E3E8EF;--radius:8px;
   --shadow:0 12px 32px rgba(16,39,71,.08);--shadow-soft:0 5px 20px rgba(16,39,71,.05);
 }
@@ -269,3 +269,16 @@ body{font-size:15px;line-height:1.72}
 
 /* EduLongView portfolio dashboard screenshot */
 .project-card img.edulongview-dashboard-preview{object-fit:cover;padding:0;background:#f3f7f6}
+
+
+/* Portfolio page: balanced two-column project presentation */
+.portfolio-cards{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1040px;margin-inline:auto}
+.portfolio-cards .project-card img{height:250px}
+.portfolio-cards .project-card img.future-forwards-preview{object-fit:cover;padding:0;background:#fff}
+@media(max-width:760px){.portfolio-cards{grid-template-columns:1fr;max-width:560px}}
+
+/* Homepage project previews use the matching project assets */
+.project-preview-card>img.east-afro-home-preview{object-fit:contain;padding:22px;background:#0B1638}
+.project-preview-card>img.future-forwards-home-preview{object-fit:cover;background:#fff}
+.project-preview-card>img.edulongview-home-preview{object-fit:cover;background:#F3F7F6}
+.project-preview-card>img.priorproof-home-preview{object-fit:contain;padding:34px;background:#F3F6FA}
