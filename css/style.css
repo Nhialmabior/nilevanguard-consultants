@@ -310,3 +310,31 @@ body{font-size:15px;line-height:1.72}
 .east-case-next .actions{margin-top:18px}
 @media(max-width:900px){.east-case-hero,.east-case-content{grid-template-columns:1fr}.east-case-hero>img{max-height:390px}.east-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.east-case-facts{grid-template-columns:1fr 1fr}.east-case-features{grid-template-columns:1fr}.east-case-next{align-items:flex-start;flex-direction:column}.east-case-hero>img{min-height:220px}}
+
+
+/* Future Forwards website case study */
+.future-case-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,62px);align-items:center}
+.future-case-hero>img{width:100%;height:100%;max-height:510px;min-height:330px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
+.future-case-summary h2,.future-case-content h2,.future-case-next h2{color:var(--navy);font-size:clamp(27px,3vw,38px);line-height:1.2;letter-spacing:-.8px;margin:10px 0 14px}
+.future-case-summary>p,.future-case-content p,.future-case-next p{color:var(--muted);line-height:1.9;margin:0 0 13px}
+.future-case-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin:23px 0}
+.future-case-facts>div{border-top:1px solid var(--line);padding-top:10px}
+.future-case-facts dt{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.future-case-facts dd{color:var(--navy);font-size:13px;font-weight:700;margin-top:3px}
+.future-case-content{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,82px)}
+.future-case-content>div{max-width:590px}
+.future-case-heading{max-width:780px;margin:0 0 32px}
+.future-case-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.future-case-feature{padding:23px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow-soft)}
+.future-case-feature>span{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
+.future-case-feature h3,.future-case-stack h3{color:var(--navy);font-size:16px;line-height:1.4;margin:17px 0 8px}
+.future-case-feature p{color:var(--muted);font-size:13px;line-height:1.8}
+.future-case-tech{align-items:start}
+.future-case-stack{padding:26px;background:#fff;border:1px solid var(--line);border-radius:7px}
+.future-case-stack h3{margin-top:0}
+.future-case-stack .check-list{margin:12px 0 20px}
+.future-case-stack .notice{margin-bottom:0}
+.future-case-next{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.future-case-next .actions{margin-top:18px}
+@media(max-width:900px){.future-case-hero,.future-case-content{grid-template-columns:1fr}.future-case-hero>img{max-height:390px}.future-case-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.future-case-facts{grid-template-columns:1fr 1fr}.future-case-features{grid-template-columns:1fr}.future-case-next{align-items:flex-start;flex-direction:column}.future-case-hero>img{min-height:220px}}
