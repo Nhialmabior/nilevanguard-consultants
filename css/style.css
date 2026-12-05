@@ -256,3 +256,13 @@ body{font-size:15px;line-height:1.72}
 .menu-toggle{display:none;align-items:center;justify-content:center}
 .menu-toggle .ui-icon{width:22px;height:22px}
 @media(max-width:1020px){.menu-toggle{display:flex}}
+
+/* Portfolio media sourced from the corresponding project repositories */
+.project-card img.brand-preview{object-fit:contain;padding:30px}
+.project-card img.east-afro-preview{background:#0B1638;padding:24px}
+.project-card img.edulongview-preview{background:#0F766E;padding:54px}
+.project-card img.priorproof-preview{background:#F3F6FA;padding:45px}
+.project-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 15px;font-size:12px;line-height:1.5}
+.project-links a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.project-links a:hover{color:var(--navy)}
+.project-links span{color:var(--muted);font-style:italic}
