@@ -27,7 +27,7 @@ Open http://localhost:5500
 - Email opens the visitor's configured email application. WhatsApp opens a chat with the business number.
 
 ## Images
-The site currently uses remote Unsplash images, including illustrative portfolio imagery. Before launch, replace the portfolio placeholders with approved screenshots of the actual projects, and use locally stored, optimised images where practical.
+Portfolio visuals now use original project assets from the East Afro Hotel, Future Forwards, EduLongView and PriorProof repositories, with direct links to selected website sections where available. The EduLongView card currently uses the project's logo mark rather than a screenshot; capture and add an authentic application screenshot before treating the portfolio visuals as complete. Review remote image hosting and optimise or store approved assets locally before launch.
 
 ## Deployment
 The production site is intended for GitHub Pages at `https://nhialmabior.github.io/nilevanguard-consultants/`. This is a static website; no build command or server-side service is required. Confirm the GitHub Pages publishing source and test the published pages after merging.
