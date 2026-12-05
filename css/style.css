@@ -236,16 +236,19 @@ body{font-size:15px;line-height:1.72}
 .sector-callout p{color:var(--muted);line-height:1.85}
 
 
-@media(max-width:1020px){.reason-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.sector-callout{align-items:flex-start;flex-direction:column}}
-@media(max-width:520px){.reason-grid,.project-preview-grid{grid-template-columns:1fr}.reason-card{min-height:0}.project-preview-card>img{height:210px}.home-service-card{min-height:205px}}.reason-card{min-height:0}.project-preview-card>img{height:210px}.home-service-card{min-height:205px}}
-
-
-/* Founder profile follows the requested portrait-first, story-below layout */
-.founder-story{grid-template-columns:minmax(0,1fr);gap:34px}
-
-
-
+@media(max-width:1020px){
+  .reason-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .sector-callout{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:520px){
+  .reason-grid,.project-preview-grid{grid-template-columns:1fr}
+  .reason-card{min-height:0}
+  .project-preview-card>img{height:210px}
+  .home-service-card{min-height:205px}
+}
 
 /* Consistent inline SVG icon system */
 .ui-icon{display:block;width:1.35em;height:1.35em;flex:0 0 auto}
